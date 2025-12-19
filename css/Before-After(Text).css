@@ -1,0 +1,21 @@
+span{
+    color: blue;
+    position: relative;
+    margin-left: 50px;
+}
+span::after{
+    content: "";
+    width: 12px;
+    height: 1px;
+    background-color: rgb(163, 99, 99);
+    position: absolute;
+    left: -15px;
+    top: 8px;
+}
+span::before{
+    content: "\f50d";
+    position: absolute;
+    left: 35px;
+    margin-left: 4px;
+    font-family: "Font Awesome 6 Brands";
+}

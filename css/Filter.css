@@ -1,0 +1,23 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.box{
+    width: 300px;
+    background-color: #e77614;
+    /* height: 300px; */
+}
+.box img{
+    width: 100%;
+    display: block;
+    /* image in-built hight lai ne ave atle display block karavi devani  */
+}
+.box:hover img{
+    filter: blur(2px);
+    filter: brightness(1.1);
+    filter: contrast(0.5);
+    filter: grayscale(1);
+    filter: sepia(1);
+    filter: opacity(0.8);
+    /* filter: opacity(80%); */
+}

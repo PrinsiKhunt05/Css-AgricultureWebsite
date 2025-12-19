@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.box{
+    width: 300px;
+    height: 300px;
+    background-color: violet;
+    transition: 3s;     
+    /* hover ni speed ochi kare */
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.box:hover{
+    transform: scaleX(2);
+    transform: scaleY(2);
+    transform: scale(0);
+
+
+    /* transform: rotateX(360deg); */
+    /* transform: rotateY(360deg); */
+    /* transform: rotate(360deg) scale(0); */
+
+    /* transform: skewX(20deg); */
+    /* transform: skewY(20deg); */
+    /* transform: skew(20deg , 20deg); */
+
+    transform: translateX(200px);
+    transform: translateY(100px);
+    transform: translate(100px , 100px);
+}

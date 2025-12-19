@@ -1,0 +1,42 @@
+h1{
+    width: 200px;
+    height: 150px;
+    background-color: aqua;
+    text-align : center;
+    line-height: 150px;
+
+    /* border-width: 10px;
+    border-style:dashed;
+    border-color: rgb(55, 219, 14); */
+
+    /* border: 10px dashed gray; */
+
+    /* border-top: 10px solid green;
+    border-bottom: 10px solid rgb(16, 16, 10); 
+    border-left: 10px solid salmon; 
+    border-right: 10px solid red;  
+
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px; */
+    /* border-bottom-left-radius: 20px; 
+    border-bottom-right-radius: 20px;   */
+
+    /* border-radius: 50px;  */
+    /* side of all */
+
+    /* border-radius: 90px 20px;  */
+     /* cross left right / right left */
+
+    /* border-radius: 70px 20px 10px;  */
+    /* left 2 cross center right */
+
+    /* border-radius: 10px 20px 30px 40px; */
+    /* left right right left */
+
+    outline-width: 10px;
+    outline-color: red;
+    outline-style: double;
+/* 
+    outline: 10px dashed yellow; */
+    
+}

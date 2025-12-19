@@ -1,0 +1,232 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.Main{
+    height: 660px;
+    width: 100%;
+    background-color: #37517e;
+}
+.Sub{
+    height: 80px;
+    width: 100%;
+    background-color: #3171e1;
+    width: calc(100% - 20px);
+    padding: 10px; 
+}
+.part1{
+    width: calc(20% - 20px);
+    height: 50px;
+    margin: 10px;
+    text-align: center;
+    float: left;
+    line-height: normal;
+    color: white;
+    /* background-color: #47b2e4; */
+}
+.part2{
+    width: calc(65% - 20px);
+    height: 50px;
+    margin: 10px;
+    text-align: center;
+    line-height: 300px;
+    float: left;
+    /* background-color: rgb(236, 144, 23); */
+}
+ul{
+ 
+}
+ul li{
+    list-style: none;
+    float: left;
+}
+
+ul li a{
+    text-decoration: none;
+    color: rgb(254, 251, 251);
+    display: block; 
+    margin: 10px;
+    padding: 5px 7px;
+    line-height: normal;
+    font-size: 18px;
+}
+
+.mainclass{
+    width: 100%;
+    height: 500px;
+    /* background-color: rgb(127, 148, 255); */
+    /* left: 0%; */
+    position: absolute;
+    display: none;
+}
+ul{
+    position: relative;
+}
+ul li:hover .mainclass{
+    display: block;
+}
+.sub{
+    width: calc(20% - 20px);
+    padding: 10px;
+    height: 170px;
+    background-color: rgb(254, 255, 255);
+    float: left;
+}
+.sub ul{
+
+}
+.sub ul li{
+    
+}
+.sub ul li a{
+    background: none;
+    color: black;
+    padding: 8px 0px;
+    margin: 0px;
+}
+
+
+part3{
+
+}
+
+button{
+    margin: 10px;
+    text-align: center;
+    line-height: normal;
+    float: left;
+    border-radius: 50px;
+    background-color: #47b2e4;
+    border: 0;
+    font-size: 18px;
+    padding: 10px 15px;
+    color: white;
+    margin-top: 15px;
+}
+/* button:hover{
+    color: white;
+} */
+
+.content-image{
+    height: 500px;
+    width: 100%;
+    background-color:  #37517e;
+}
+.container{
+    width: 1140px;
+    height: 500px;
+    margin: auto;
+    background-color:  #37517e;
+}
+.parta{
+    width: calc(50% - 20px);
+    height: 360px;
+    margin: 10px;
+    float: left;
+    line-height: normal;
+    color: #f4f6f8;
+    background-color: #37517e;
+    font-size: 22px;
+    padding-top: 120px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;  
+}
+.bon{
+    float: left;
+    padding-right: 10px;
+    padding-top: 15px;
+    padding-left: 0px;
+    
+}
+.start{
+    float: right;
+    padding-top: 12px;
+    padding-left: 13px;
+}
+.partb{
+    width: calc(50% - 20px);
+    height: 480px;
+    margin: 10px;
+    text-align: center;
+    line-height: 300px;
+    float: left;
+}
+.image{
+    width: 100%;
+    height: 480px;
+    /* background-repeat: no-repeat;
+    background-size: contain; */
+    background-image: url('https://bootstrapmade.com/content/demo/Arsha/assets/img/hero-img.png');
+    background-size: 100% 100%; 
+}
+.logo{
+    height: 80px;
+    width: 100%;
+    background-color: gainsboro;
+}
+
+.partaa{
+    width: calc(15% - 40px);
+    height: 50px;
+    margin: 20px;
+    float: left;
+    /* background-color: blanchedalmond; */
+    background-image: url("https://bootstrapmade.com/content/demo/Arsha/assets/img/clients/clients-6.webp");
+    background-size: 100% 100%; 
+    
+}
+.partbb{
+    width: calc(15% - 40px);
+    height: 50px;
+    margin: 20px;
+    float: left;
+    /* background-color: blanchedalmond; */
+    background-image: url("https://bootstrapmade.com/content/demo/Arsha/assets/img/clients/clients-7.webp");
+    background-size: 100% 100%; 
+}
+.partcc{
+    width: calc(15% - 40px);
+    height: 50px;
+    margin: 20px;
+    float: left;
+    /* background-color: blanchedalmond; */
+    background-size: 100% 100%;
+    background-image: url("https://bootstrapmade.com/content/demo/Arsha/assets/img/clients/clients-2.webp");
+    
+}
+.partdd{
+    width: calc(15% - 40px);
+    height: 50px;
+    margin: 20px;
+    float: left;
+    /* background-color: blanchedalmond; */
+    background-size: 100% 100%;
+    background-image: url("https://bootstrapmade.com/content/demo/Arsha/assets/img/clients/clients-5.webp");
+}
+.partee{
+    width: calc(15% - 40px);
+    height: 50px;
+    margin: 20px;
+    float: left;
+    /* background-color: blanchedalmond; */
+    background-size: 100% 100%;
+    background-image: url("https://bootstrapmade.com/content/demo/Arsha/assets/img/clients/clients-8.webp");
+}
+.partff{
+    width: calc(12.5% - 40px);
+    height: 50px;
+    margin: 20px;
+    float: left;
+    /* background-color: blanchedalmond; */
+    background-size: 100% 100%;
+    background-image: url("https://bootstrapmade.com/content/demo/Arsha/assets/img/clients/clients-4.webp");
+}
+.partgg{
+    width: calc(12.5% - 40px);
+    height: 50px;
+    margin: 20px;
+    float: left;
+    /* background-color: blanchedalmond; */
+    background-size: 100% 100%;
+    background-image: url("https://bootstrapmade.com/content/demo/Arsha/assets/img/clients/clients-3.webp");
+}
+

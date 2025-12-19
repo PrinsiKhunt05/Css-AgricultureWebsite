@@ -1,0 +1,339 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.align-item{
+    align-items: center;
+}
+header{
+        position: sticky;
+        top: 0; 
+        z-index: 999;
+}
+.container{
+    width: 1140px;
+    margin: auto;
+}
+.w-100{
+    width: 100%;
+    background-color: #23292b;
+}
+.w-15{
+    width: 20%;
+    color: white;
+    font-size: 25px;
+    letter-spacing: 0.5px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+}
+.w-70{
+    width: 80%;
+}
+.w-70 ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+}
+.w-70 ul li{
+    padding: 0;
+}
+.w-70 ul li a{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 35px 0px;
+    display: block;
+}
+.main{
+    position: absolute;
+    top: 91px;
+    display: none;
+    z-index: 3;
+}
+.main ul li a{
+    padding: 5px;
+}
+.sub{
+    width: 120%;
+    background-color:black;
+    display: block;
+}
+.sub ul{
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+.sub ul li a{
+    color: white;
+}
+.sub-menu{
+    left: -120%;
+    width: 100%;
+    display:none;
+}
+.w-70 ul li:hover > .main{
+    display: block; 
+}
+button{
+    padding: 13px 13px;
+    background-color:#ceaf7f;
+    color: white;
+    border-radius: 25px;
+    border: 1px solid black;
+}
+.w-1000{
+    width: 100%;
+    background-color: black;
+    padding-top: 30px;
+}
+.p1{
+    width: 45%;
+    margin-left: 50px;
+}
+.p1 p{
+    width: 29%;
+    color: #c99445;
+    font-size: 16px;
+    background-color: #d1bb9c;
+    padding: 13px 17px;
+    border-radius: 20px;
+}
+.p1 h1{
+    width: 70%;
+    color: white;
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.2;
+    font-family: "Libre Baskerville", sans-serif;
+    padding-top: 20px;
+}
+h5{
+    width: 70%;
+    line-height: 1.5;
+    color: white;
+    padding-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+}
+h2{
+    font-size: 15px;
+    color: white;
+    font-weight: 700;
+    padding-left: 7px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+i{
+    padding-top: 20px;
+}
+h3{
+    color: white;
+    font-size: 15px;
+    font-weight: 300;
+    border: transparent;
+    padding: 15px 20px;
+    background-color: #ceaf7f;
+    border-radius: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+h4{
+    color: white;
+    font-size: 15px;
+    font-weight: 300;
+    border: transparent;
+    border-radius: 5px;
+    padding: 15px 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: black;
+    border: 2px solid white;
+    margin-bottom: 20px;
+}
+.social{
+    width: 40%;
+    padding-top: 10px;
+}
+.social i{
+    padding: 13px 13px;
+    border-radius: 50%;
+    background-color: #23292b;
+    font-size: 17px;
+}
+.col-gep{
+    column-gap: 10px;
+}
+.p2{
+    width: 40%;
+}
+.p2 img{
+    width: 125%;
+    height: 650px;
+    padding-top: 130px;
+    padding-bottom: 60px;
+}
+.q1{
+    width: 50%;
+}
+
+.w-1000 .q1 h1{
+    font-size: 30px;
+    text-transform: capitalize;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: relative;
+    color: white;
+    padding-bottom: 20px;
+}
+.w-1000 .q1 h1::after{
+    content: '';
+    width: 55px;
+    height: 4px;
+    background-color: #ceaf7f;
+    position: absolute;
+    top: 35px;
+    left: 4px;
+}
+.q1 p i{
+    padding-top: 10px;
+    color: white;
+    font-size: 20px;
+}
+.q1 p{
+    padding-top: 20px;
+    color: white; 
+    font-size: 17px;
+}
+.card{
+    width: 80%;
+    background-color: #23292b;
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+.qq1{
+    width: 30%;
+    padding-left: 30px;
+    padding-top: 30px;
+}
+.qq1 img{
+    width: 70%;
+    border-radius: 50%;
+    border: 2px solid #ceaf7f;
+}
+.qq2{
+    width: 70%;
+}
+.qq2 p i{
+    color: white;
+    font-size: 15px;
+}
+.qq2 h5{
+    color: gainsboro;
+    padding-top: 10px;
+    font-weight: 700;
+}
+.q2{
+    width: 50%;
+    position: relative;
+}
+.q2 img{
+    width: 80%;
+    margin-top: 60px;
+    margin-left: 30px;
+    border: 3px solid #243438;
+    border-radius: 10px;
+    position: relative;
+}
+.content{
+    width: 77px;
+    position: absolute;
+    padding: 20px 18px;
+    background-color: #ceaf7f;
+    border-radius: 50%;
+    color: white;
+    top: 26px;
+    left: 10px;
+    z-index: 1;
+    font-family: math;
+    font-weight: 700;
+    font-size: 17px;
+}
+.pic2 img{
+    width: 60%;
+    margin-top: 0px;
+    margin-left: 0px;
+    top: -90px;
+    left: 286px;
+    border: 4px solid #243438;
+}
+.f1{
+    width: 40%;
+}
+.f1 p{
+    color:white;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.f1 h5{
+    width: 100%;
+    color: white;
+}
+.f888{
+    width: 50%;
+    padding-top: 20px;
+}
+.f2{
+    width: 15%;
+}
+.f2 h5{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 0px;
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+.f2 ul li{
+    padding: 5px;
+}
+.f2 ul li a{
+    color:#f1f3f5;
+}
+.f4{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 20px;
+}
+.ft{
+    width: 100%;
+    background-color: #23292b;
+    margin-top: 40px;
+}
+.ft p{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+}
+.ft h5{
+    color: white;
+    padding-left: 500px;
+    padding-top: 0px;
+    position: relative;
+    padding-bottom: 10px;
+}
+.ft h5::after{
+    content: 'Bootstrapmade';
+    position: absolute;
+    color: #c99445;
+    left: 590px;
+    font-size: 14px;
+}

@@ -1,0 +1,34 @@
+h5{
+    width: 300px;
+    height: 300px;
+    background-color: aqua;
+    text-align: center;
+    line-height: 300px;
+    text-decoration: underline;
+    text-decoration-style: double;
+    text-decoration-color: purple;
+}
+h5:hover{
+    color: blue;
+    background-color: rgb(35, 246, 28);
+}
+
+.Demo{
+    color: red;
+    background-color: aquamarine;
+}
+
+#Demo1{
+    background-color: rgb(231, 30, 30);
+    color: rgb(242, 248, 246);
+    text-decoration: underline;
+    text-decoration-style: double;
+    /* text-transform: lowercase; */
+    text-shadow: 80px 30px 1px #9ba8ac; 
+    font-size: 20px;
+    font-weight: 500;   /* font patla ya jada karva mate */
+    font-style: italic;
+    font-variant: small-caps;   
+    /* fist letter big and baki na small mate */
+
+}

@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width: 200px;
+    height: 100px;
+    background-color: #69d2fb;
+    margin-top: 100px;
+    margin-left: 500px;
+    padding-top: 60px;  
+    position: relative;
+}
+.circle{
+    width: 30px;
+    height: 30px;
+    background-color: #69d2fb;
+    border-radius: 50px;
+
+    outline-width: 10px;
+    outline-color: gainsboro;
+    outline-style: dotted;
+
+    /* animation-name: demo;
+    animation-duration: 3s;
+    animation-iteration-count: infinite; 
+    animation-delay: 3s;  */
+
+    animation: demo 2s linear infinite 3s;
+    position: absolute;
+    margin-left: 85px;
+}
+@keyframes demo{
+    0%{
+        transform: rotate(0);
+    }   
+    100%{
+        transform: rotate(360deg);   
+    }
+}

@@ -1,0 +1,594 @@
+/* --- RESPONSIVE CSS --- */
+
+/* 1. મોટા ટેબ્લેટ અને લેપટોપ માટે (Max-width: 1200px) */
+@media (max-width: 1199px) {
+    .container {
+        width: 95%;
+    }
+    .box {
+        width: 31%; /* એક લાઈનમાં 3 બોક્સ */
+    }
+}
+@media (max-width: 992px) {
+    .w-20 { width: auto; } /* લોગો પોતાની જગ્યા લેશે */
+    .w-80 { width: auto; }
+    .w-80 ul { display: none; } /* મોબાઈલમાં મેનુ છુપાવો */
+    .aaa { 
+        display: block !important; 
+        font-size: 25px; 
+        margin-right: 15px;
+    }
+    .box1 {
+        width: auto !important;
+        margin: 0 !important; /* જૂનું margin-left અને margin-top કાઢી નાખ્યું */
+        position: relative !important;
+        left: 0 !important; 
+        top: 0 !important;
+    }
+
+    .circle1 {
+        margin: 0 !important; /* સર્કલ પરનું એક્સ્ટ્રા માર્જિન 0 કર્યું */
+        position: relative;
+        left: 0 !important;
+        top: 0 !important;
+    }
+    .circle1 i {
+        position: absolute;
+        top: 50%;
+        left: 55%; /* પ્લે બટન હોવાથી સહેજ જમણી તરફ (visual balance માટે) */
+        transform: translate(-50%, -50%);
+    }
+    .f1, .f2, .f3, .f4, .f5 {
+        width: 45%; /* ટેબ્લેટમાં 2-2 ની જોડી */
+        text-align: left;
+    }
+    .container { width: 90%; }
+    
+    /* Animation Section Fix */
+    .p1, .p2 { width: 100%; text-align: center; }
+    .p2 {
+        width: 100% !important;
+        height: 400px; /* પ્રોપર હાઈટ આપવી જેથી બેકગ્રાઉન્ડ ઈમેજ દેખાય */
+        display: flex !important;
+        justify-content: center !important; /* હોરીઝોન્ટલી સેન્ટર */
+        align-items: center !important;    /* વર્ટિકલી સેન્ટર */
+        margin-top: 30px;
+        position: relative;
+    }
+    .p1 h6 { width: 100%; }
+    
+    /* Logo Section Fix */
+    .part1, .part2 { width: 100%; margin: 0; }
+    .part1 { height: 350px; margin-bottom: 20px; }
+    .part2 h1 { padding: 0 20px; }
+    .part2 p { padding: 20px; }
+    
+    /* Services Fix */
+    .box { width: 48%; margin-bottom: 15px; }
+    
+    /* Blog Cards Fix */
+    .c1 { width: 48%; margin-bottom: 20px; }
+}
+
+/* ટેબ્લેટ માટે (એક લાઈનમાં ૨ બોક્સ) */
+@media (max-width: 992px) {
+    .box {
+        width: 48%; /* ૨ બોક્સ વચ્ચે થોડી ગેપ રાખશે */
+        margin-bottom: 20px;
+    }
+    .box h3 {
+        font-size: 1.3rem; /* અહીં ફોન્ટ થોડા મોટા રાખવા */
+    }
+}
+@media (max-width: 992px) {
+    /* Logo / Why Choose Us Section */
+    .logo .flex.wrap {
+        flex-direction: column; /* એકની નીચે એક લાવવા */
+    }
+
+    .part1 {
+        width: 100% !important;
+        margin-left: 0 !important;
+        margin-top: 0 !important;
+        height: 350px; /* મોબાઈલ માટે પ્રોપર હાઈટ */
+        background-position: center;
+    }
+
+    .part2 {
+        width: 100% !important;
+        padding: 40px 20px !important;
+        text-align: center; /* બધું સેન્ટર કરવા */
+    }
+
+    .part2 h1 {
+        padding: 0 10px 20px 10px !important;
+        font-size: 28px;
+    }
+
+    .part2 p {
+        padding: 0 10px 30px 10px !important;
+    }
+
+    /* નાના લોગો અને લિસ્ટ (Plants needs rain, etc.) */
+    .l1 {
+        width: 100% !important;
+        margin-left: 0 !important;
+        margin-bottom: 20px;
+    }
+
+    .l1 .flex {
+        justify-content: center; /* આઈકન અને લખાણ સેન્ટરમાં */
+    }
+}
+@media (max-width: 992px) {
+    .animation .new .flex.wrap {
+        flex-direction: column-reverse; /* પહેલા વિડીયો દેખાય પછી લખાણ (વધુ સારું લાગે) */
+    }
+
+    .p1, .p2 {
+        width: 100% !important;
+        text-align: center;
+    }
+
+    .p1 {
+        padding: 40px 15px !important;
+    }
+
+    .p1 h6 {
+        width: 100% !important;
+        padding: 20px 0 !important;
+    }
+
+    .p1 h3 {
+        text-align: left; /* ચેક માર્ક વાળી લિસ્ટ લેફ્ટ જ રાખવી */
+        display: inline-block; /* સેન્ટરમાં રાખવા માટે આ જરૂરી છે જો તમે ઈચ્છો તો */
+        width: 100%;
+    }
+
+    .box1 {
+        margin: 0 auto !important; /* વીડિયો બટન સેન્ટરમાં */
+        left: 50%;
+        transform: translateX(-80%); /* બટન ને બરાબર વચ્ચે લાવવા */
+    }
+}
+@media (max-width: 992px) {
+    /* આખા કન્ટેઈનરને સેન્ટર કરવા માટે */
+    .part2 {
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* બધું સેન્ટરમાં લાવવા */
+        text-align: center;
+    }
+
+    /* દરેક આઈકન વાળી રો (Row) માટે */
+    .l1 {
+        width: 80% !important; /* અથવા તમારી જરૂરિયાત મુજબ */
+        margin: 0 auto 20px auto !important; /* સેન્ટર કરવા માટે */
+    }
+
+    .l1 .flex.wrap {
+        display: flex !important;
+        flex-wrap: nowrap !important; /* આઈકન અને લખાણને એક જ લાઈનમાં રાખવા */
+        align-items: center;
+        text-align: left; /* લખાણ ડાબી બાજુ રાખવા */
+    }
+
+    .logo1 {
+        width: 60px !important; /* આઈકન માટે ફિક્સ વિડ્થ */
+        flex-shrink: 0; /* આઈકન દબાય નહીં તે માટે */
+        display: flex;
+        justify-content: center;
+        margin-right: 15px; /* આઈકન અને લખાણ વચ્ચે જગ્યા */
+    }
+
+    .content1 {
+        width: auto !important;
+        padding-left: 0 !important;
+    }
+
+    .content1 p {
+        margin: 0 !important;
+        padding: 0 !important;
+        font-size: 18px;
+    }
+
+    .content1 .Abc {
+        font-size: 14px !important;
+        opacity: 0.8;
+    }
+}
+
+/* 2. ટેબ્લેટ અને આઈપેડ માટે (Max-width: 992px) */
+@media (max-width: 991px) {
+    .w-80 ul {
+        display: none; /* ડેસ્કટોપ મેનુ છુપાવો (મોબાઈલ મેનુ માટે) */
+    }
+    .aaa {
+        display: block !important; /* હેમબર્ગર આઈકન બતાવો */
+        cursor: pointer;
+        font-size: 28px;
+        float: right;
+    }
+    
+    .flex {
+        flex-wrap: wrap; /* બધી વસ્તુઓ નીચે આવતી જશે */
+    }
+
+    .w-20, .w-80 {
+        width: 50%;
+    }
+
+    .box {
+        width: 48%; /* એક લાઈનમાં 2 બોક્સ */
+    }
+
+    .part1, .part2, .p1, .p2 {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .part1 {
+        height: 400px;
+        margin-top: 20px;
+    }
+
+    .pic1 {
+        width: 100%; /* ઈમેજ લાઈન એક નીચે એક */
+        margin-bottom: 20px;
+    }
+
+    .radius1 {
+        width: 100%;
+    }
+
+    .c1 {
+        width: 48%; /* બ્લોગ કાર્ડ્સ 2 લાઈનમાં */
+    }
+
+    .fp1 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .f1, .f2, .f3, .f4, .f5 {
+        width: 45%; /* ફૂટર લિન્ક્સ બે લાઈનમાં */
+        margin-bottom: 30px;
+    }
+    .flex.wrap {
+        justify-content: center;
+    }
+    
+    .box, .c1 {
+        width: 45%; /* ટેબ્લેટમાં બે-બે કાર્ડ */
+        margin-bottom: 20px;
+    }
+    
+    .p1, .p2 {
+        width: 100%; /* એનિમેશન વાળો ભાગ ફૂલ વિડ્થ */
+    }
+}
+@media (max-width: 990px) {
+    /* આખા સેક્શનમાં ફ્લેક્સ ને કોલમ કરો */
+    .black .flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px; /* ઈમેજીસ વચ્ચે જગ્યા રાખવા */
+    }
+
+    .pic1 {
+        width: 100% !important; /* મોબાઈલમાં ફૂલ વિડ્થ */
+        height: auto !important; /* ફિક્સ હાઈટ કાઢી નાખો */
+        margin: 0 0 20px 0 !important; /* નેગેટિવ માર્જિન કાઢી નાખ્યું */
+    }
+
+    .pic1 img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 8px; /* લુક સુધારવા માટે */
+    }
+
+    /* બ્લેક સેક્શનમાં નીચે જગ્યા આપો */
+    .black {
+        padding-bottom: 50px !important;
+    }
+}
+
+@media (max-width: 990px) {
+    .black h4, .black h2 {
+        text-align: center;
+        margin-left: 0 !important;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+@media (max-width: 990px) {
+    .w-100 .container .flex {
+        padding: 10px 20px; /* થોડી જગ્યા રાખવા માટે */
+    }
+
+    .w-20 {
+        width: auto; /* ફિક્સ 20% કાઢી નાખવું જેથી લોગો ડાબી બાજુ જ રહે */
+        text-align: left;
+    }
+
+    .w-80 {
+        width: auto; /* આઈકન માટે જરૂરી જગ્યા જ લેશે */
+        display: flex;
+        justify-content: flex-end; /* આઈકનને જમણી બાજુ ખેંચશે */
+    }
+
+    .w-80 ul {
+        display: none; /* મેનુ છુપાવી દેવું */
+    }
+
+    .aaa {
+        display: block !important; /* હેમબર્ગર આઈકન દેખાડવો */
+        font-size: 28px;
+        cursor: pointer;
+    }
+}
+@media (max-width: 768px) {
+    .p2 {
+        width: 100%;
+        min-height: 300px;
+    }
+}
+
+/* 3. મોબાઈલ ફોન માટે (Max-width: 768px) */
+@media (max-width: 767px) {
+
+
+    .text {
+        width: 90%;
+    }
+
+    .text h1 {
+        font-size: 24px;
+        padding: 20px 0;
+    }
+
+    .text p {
+        font-size: 14px;
+        padding: 0;
+    }
+
+    .box, .c1 {
+        width: 100%; /* બધું એક જ લાઈનમાં ફૂલ વિડ્થ */
+    }
+
+    .services h2, .context h3, .content h3 {
+        font-size: 22px;
+    }
+
+    .inputClass {
+        width: 65%;
+    }
+
+    .pp2 {
+        width: 35%;
+    }
+
+    .pp2 p {
+        font-size: 18px;
+        padding-top: 15px;
+    }
+
+    .f1, .f2, .f3, .f4, .f5 {
+        width: 100%; /* ફૂટરમાં બધું ફૂલ વિડ્થ */
+        text-align: center;
+    }
+
+    .f2 p::before {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .lf1, .lf2 {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+    
+    .col-gep2 {
+        justify-content: center;
+    }
+}
+/* 766px thi nani screen mate */
+@media (max-width: 766px) {
+    
+    /* Service Section Title and Subtitle */
+    .services h3 {
+        font-size: 22px;
+        margin-bottom: 5px;
+    }
+    .services h2 {
+        font-size: 28px;
+        padding: 0 15px 30px 15px; /* Side ma thodi jagya */
+        line-height: 1.3;
+    }
+
+    /* Card/Box Styling */
+    .box {
+        width: 100% !important; /* Card full width thai jashe */
+        margin-bottom: 25px;
+        padding: 40px 20px; /* Card ni andar padding badhari didhi che */
+        border-radius: 8px; /* Thoda round corners */
+        text-align: center;
+    }
+
+    /* Card na numbers (01, 02...) */
+    .box p:first-child {
+        font-size: 24px;
+        font-weight: bold;
+        opacity: 0.3;
+        margin-bottom: 10px;
+    }
+
+    /* Card ni Icon Image */
+    .image {
+        width: 120px; /* Image size badhari */
+        height: 120px;
+        margin: 0 auto 20px auto; /* Center alignment and bottom margin */
+        background-size: contain;
+    }
+
+    /* Card Title (Planting, Mulching etc.) */
+    .box h3 {
+        font-size: 26px !important; /* Font size moti kari */
+        font-weight: 600;
+        color: #116530;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    /* Card Paragraph Text */
+    .box p:last-child {
+        font-size: 18px !important; /* Paragraph pan moto karyo */
+        line-height: 1.6;
+        color: #444;
+        text-align: center;
+        padding: 0 10px;
+        margin-left: 0; /* Junu margin kadhi nakhyu */
+    }
+}
+/* મોબાઈલ માટે (એક લાઈનમાં ૧ બોક્સ) */
+@media (max-width: 600px) {
+    .box {
+        width: 100%; /* ફૂલ વિડ્થ બોક્સ */
+        padding: 30px 15px;
+    }
+    
+    .box h3 {
+        font-size: 1.4rem; /* મોબાઈલમાં હેડિંગ સ્પષ્ટ દેખાય તે માટે */
+        margin-bottom: 10px;
+    }
+    
+    .box p {
+        font-size: 1rem; /* પેરેગ્રાફની સાઈઝ નાની ન થઈ જાય તે માટે */
+        padding-bottom: 10px;
+    }
+
+    .image {
+        width: 100px; /* મોબાઈલમાં આઈકન થોડો મોટો દેખાય */
+        height: 100px;
+        margin: 0 auto; /* સેન્ટર કરવા માટે */
+    }
+}
+@media (max-width: 576px) {
+    .box, .c1, .pic1 {
+        width: 100%; /* મોબાઈલમાં એક-એક કાર્ડ */
+    }
+    
+    .text h1 {
+        font-size: 22px;
+        padding: 50px 20px 10px 20px;
+    }
+    
+    /* કાર્ડની ડેટ નાની સ્ક્રીન પર સેન્ટર કે રાઈટ એડજસ્ટ */
+    .card1::before {
+        font-size: 10px;
+        padding: 5px 10px;
+    }
+    .f1, .f2, .f3, .f4, .f5 {
+        width: 100%; /* મોબાઈલમાં એકની નીચે એક */
+        text-align: center;
+    }
+    .f2 p::before{ 
+        left: 50%; transform: translateX(-50%); 
+    }
+    .box, .c1, .pic1 { width: 100%; }
+    
+    .inputClass { width: 100%; margin-bottom: 10px; }
+    .pp2 { width: 100%; }
+    .ww-100 .flex { flex-direction: column; }
+    
+    .text h1 { font-size: 24px; padding: 30px 10px; }
+    
+    /* Footer bottom fix */
+    .lfooter .flex { flex-direction: column; text-align: center; }
+    .lf2 .col-gep2 { justify-content: center; margin-top: 15px; }
+}
+@media (max-width: 480px) {
+    .container {
+        width: 95% !important;
+        padding: 0 10px !important;
+    }
+}
+@media (max-width: 480px) {
+    .c1 h2 {
+        font-size: 18px !important;
+        padding: 10px !important;
+    }
+
+    .name .flex {
+        flex-direction: row !important; /* આઈકન અને નામ બાજુ-બાજુમાં જ રાખવા */
+        justify-content: flex-start !important;
+        gap: 10px !important;
+        padding: 0 10px !important;
+    }
+
+    .name p {
+        font-size: 17px !important;
+    }
+
+    .read p {
+        font-size: 16px !important;
+        margin-left: 25px !important;
+    }
+}
+@media (max-width: 480px) {
+    .card1 {
+        position: relative;
+        overflow: hidden; /* વધારાનો પટ્ટો છુપાવવા માટે */
+    }
+
+    .card1::before {
+        content: "DECEMBER 12" !important;
+        position: absolute !important;
+        top: 230px !important; /* ઉપરના ખૂણે રાખવા માટે */
+        right: 0px !important;
+        left: auto !important;
+        bottom: auto !important;
+        width: auto !important; /* ફિક્સ પહોળાઈ કાઢી નાખવી */
+        height: auto !important; /* વધારાની લંબાઈ કાઢી નાખવી */
+        padding: 5px 10px !important;
+        font-size: 11px !important;
+        background-color: #116530 !important;
+        z-index: 5;
+    }
+}
+/* 4. નાના મોબાઈલ માટે (Max-width: 480px) */
+@media (max-width: 480px) {
+    .ww-100 {
+        margin-left: 0;
+    }
+    
+    .inputClass input {
+        font-size: 16px;
+        padding: 15px;
+    }
+    
+    .name i {
+        padding-left: 15px;
+        padding-top: 10px;
+        font-size: 20px;
+        padding-right: 0px !important;
+    }
+
+    .card1::before {
+        left: auto;
+        right: 10px;
+        top: 10px;
+    }
+}
+/* Thoda vadhu nana mobile mate (Optional but recommended) */
+@media (max-width: 480px) {
+    .box h3 {
+        font-size: 22px !important;
+    }
+    .box p:last-child {
+        font-size: 16px !important;
+    }
+}
